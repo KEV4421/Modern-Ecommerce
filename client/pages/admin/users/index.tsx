@@ -3,7 +3,7 @@ import SEO from '../../../components/SEO';
 import UsersList from '../../../components/UsersList';
 import { seoConfig } from '../../../utils';
 
-const UsersPage: NextPage = () => {
+const AdminUsersPage: NextPage = () => {
   return (
     <>
       <SEO {...seoConfig} />
@@ -13,4 +13,4 @@ const UsersPage: NextPage = () => {
     </>
   );
 };
-export default UsersPage;
+export default AdminUsersPage;
